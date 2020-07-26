@@ -1,4 +1,4 @@
-#Working with a calculator
+# Working with a calculator
 
 ## Starting a calculator
 
